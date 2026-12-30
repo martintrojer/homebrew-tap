@@ -1,25 +1,25 @@
 class Mdroots < Formula
   desc "Markdown and org language server and CLI with zero-config root discovery"
   homepage "https://github.com/martintrojer/mdroots"
-  version "0.4.2"
+  version "0.4.3"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
 
-    url "https://github.com/martintrojer/mdroots/releases/download/v0.4.2/mdroots-v0.4.2-aarch64-apple-darwin.tar.gz"
-    sha256 "e5adb84dc11cbd04feab1839d9a65e50d92cf43365868283e9e49c58082fbf05"
+    url "https://github.com/martintrojer/mdroots/releases/download/v0.4.3/mdroots-v0.4.3-aarch64-apple-darwin.tar.gz"
+    sha256 "c34c7e16c7777bfd15db9499c75d3948be7253dcb53e3dc8f64ba823c82050ec"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/martintrojer/mdroots/releases/download/v0.4.2/mdroots-v0.4.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "df995b696dc3b2bff95bb4e8850d50696543836f1c8b5224d64d02bad9836fa5"
+      url "https://github.com/martintrojer/mdroots/releases/download/v0.4.3/mdroots-v0.4.3-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c79c2b9cd009716d092009bde0ff1993920764b0441101a7093f4a3cefcf1a70"
     end
 
     on_arm do
-      url "https://github.com/martintrojer/mdroots/releases/download/v0.4.2/mdroots-v0.4.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d77cc1f8316d3d4ff596dc798d6664507f5a4e7ff0bfe27bfceb0b6bff9c0ccf"
+      url "https://github.com/martintrojer/mdroots/releases/download/v0.4.3/mdroots-v0.4.3-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "faa7ac08f1ba5c8fee7dc64466b10eb70ba8f7aa3030174c878c92430d789397"
     end
   end
 
