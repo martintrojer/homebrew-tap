@@ -1,25 +1,25 @@
 class Muzzle < Formula
   desc "Per-host admission for heavy commands, with a self-tuning run log"
   homepage "https://github.com/mu-crew/muzzle"
-  version "0.5.4"
+  version "0.5.5"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
 
-    url "https://github.com/mu-crew/muzzle/releases/download/v0.5.4/muzzle-v0.5.4-aarch64-apple-darwin.tar.gz"
-    sha256 "02d7a908c384ac486288e3e58ae78aaaebea68d64fda1b95c318029c547cb526"
+    url "https://github.com/mu-crew/muzzle/releases/download/v0.5.5/muzzle-v0.5.5-aarch64-apple-darwin.tar.gz"
+    sha256 "53dd91015dcc7d10093d26f307a4c0bb987007eac696c70099f4a0a67a4e0ad1"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/mu-crew/muzzle/releases/download/v0.5.4/muzzle-v0.5.4-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b5d103fa9d420a0cd50294d00621267e9324ce38e07727f07482fbc85ec503d1"
+      url "https://github.com/mu-crew/muzzle/releases/download/v0.5.5/muzzle-v0.5.5-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9d7a32f562c1b6d8e43ada0d27be113f1880cb22bbcacec1c34fb0cb4b793225"
     end
 
     on_arm do
-      url "https://github.com/mu-crew/muzzle/releases/download/v0.5.4/muzzle-v0.5.4-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "daadf40b9b39dafef880923c053fb8d92f6a69059b3cf7fda92a3f8b5098dc1b"
+      url "https://github.com/mu-crew/muzzle/releases/download/v0.5.5/muzzle-v0.5.5-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "64c4c38fe516d100c0c1defb8a7891eb2f2f9e8da3f5a5a5db665c07772261f6"
     end
   end
 
