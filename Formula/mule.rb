@@ -1,25 +1,25 @@
 class Mule < Formula
   desc "Durable remote SSH jobs, files and agent tools"
   homepage "https://github.com/mu-crew/mule"
-  version "0.8.4"
+  version "0.8.5"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
 
-    url "https://github.com/mu-crew/mule/releases/download/v0.8.4/mule-v0.8.4-aarch64-apple-darwin.tar.gz"
-    sha256 "1045440db5de1dd69344d109eb183a54e62a3725e6ae07c3305dc5ea6f273fa5"
+    url "https://github.com/mu-crew/mule/releases/download/v0.8.5/mule-v0.8.5-aarch64-apple-darwin.tar.gz"
+    sha256 "ec26928d97cced42fc92800adfe7eb0917bca67893ee0db2e558fc260824af00"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/mu-crew/mule/releases/download/v0.8.4/mule-v0.8.4-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "fea59fc5b59a17672085ed125ed68ac19739e793f06dd4ef3d6c0973aa4243e6"
+      url "https://github.com/mu-crew/mule/releases/download/v0.8.5/mule-v0.8.5-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "df91516c36b239cdfa846da86878d14ed58dbb8b02037139156c4a50ea94c075"
     end
 
     on_arm do
-      url "https://github.com/mu-crew/mule/releases/download/v0.8.4/mule-v0.8.4-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e0cecbd7b7bdaebe31e49b444c788051ee9bd3375aacb28e408a20b6aea58957"
+      url "https://github.com/mu-crew/mule/releases/download/v0.8.5/mule-v0.8.5-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "00c7a3e506811c6da7b2582bc192e41708a5c1dc464f04bad4783cc4dd4a6908"
     end
   end
 
